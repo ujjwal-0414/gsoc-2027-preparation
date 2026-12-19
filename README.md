@@ -32,3 +32,10 @@ Google Summer of Code 2027.
 ## Progress
 
 Day 1 - Started learning Git and GitHub.
+
+## Day 2 Progress
+
+- Learned Git staging and commits.
+- Practised git diff.
+- Understood git restore and git reset.
+- Practised safe change management.
